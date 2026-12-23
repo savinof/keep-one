@@ -9,6 +9,10 @@ The app is intentionally conservative:
 - Deletion only happens after explicit user selection and confirmation.
 - Processing is on-device only.
 
+## Contributing
+
+See the [contribution guide](CONTRIBUTING.md) for issues, pull requests, and local checks.
+
 ## Product Goal
 
 Reduce decision fatigue for repeated shots by:
