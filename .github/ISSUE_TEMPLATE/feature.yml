@@ -1,0 +1,27 @@
+name: Feature or improvement
+description: Propose a change with a verifiable outcome.
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: Who needs this and what should they be able to do?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: List observable behaviors or checks that demonstrate completion.
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: Implementation and verification plan
+      description: Summarize the approach and planned checks, or link the plan if it is recorded separately.
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and scope
+      description: Link related issues or PRs and identify work that belongs in a follow-up.

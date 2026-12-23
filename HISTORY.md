@@ -15,3 +15,9 @@ format.
 **Codex chat title** — Riutilizzare il workflow di progetto
 
 - Restored the complete Markdown example and privacy guidance from the shared template during final review.
+
+## 2026-12-23T13:40:03Z — Adopt workflow template v1.1.0
+
+**Codex chat title** — Riutilizzare il workflow di progetto
+
+- Adopted planning and review guidance and the updated GitHub forms while preserving the project's existing contribution rules.
