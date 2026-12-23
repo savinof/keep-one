@@ -1,0 +1,24 @@
+name: Bug report
+description: Describe a problem and how to verify the fix.
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps and environment
+      description: Include version, platform, and reproducible steps. Use synthetic examples and remove private data.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Describe what happened, including any relevant error message with private data removed.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: Describe the result that would verify the fix.
+    validations:
+      required: true
